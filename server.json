@@ -3,8 +3,17 @@
   "name": "com.cleverqa/cleverqa",
   "title": "CleverQA",
   "description": "Uptime, cron and crash monitoring you set up by telling your AI assistant what to watch.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://cleverqa.com/ai",
+  "icons": [
+    {
+      "src": "https://cleverqa.com/brand/cleverqa-logo-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/clementina-enterprises/cleverqa-mcp",
     "source": "github"

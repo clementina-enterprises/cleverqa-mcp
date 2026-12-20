@@ -90,4 +90,7 @@ The spec format is documented at <https://cleverqa.com/ai>.
 - Documentation: <https://cleverqa.com/ai>
 - Email: chaim@cleverqa.com
 
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/clementina-enterprises-cleverqa-mcp-nx3jwx?v=5af060e8b3564ba3b1d244c947e8ec2d)](https://m8ven.ai/mcp/clementina-enterprises-cleverqa-mcp-nx3jwx?s=readme)
+
 CleverQA is a product of Clementina Enterprises, LLC.
